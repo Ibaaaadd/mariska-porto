@@ -821,6 +821,35 @@ img, svg {
   border-top: 1px solid var(--line);
 }
 
+.exp-subsection {
+  margin-bottom: 48px;
+}
+
+.exp-subsection:last-child {
+  margin-bottom: 0;
+}
+
+.exp-subsection-title {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--green);
+  margin: 0 0 32px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid var(--line);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.exp-subsection-title svg {
+  width: 28px;
+  height: 28px;
+  stroke-width: 2;
+  color: var(--brass);
+  flex-shrink: 0;
+}
+
 .exp-timeline {
   display: flex;
   flex-direction: column;
